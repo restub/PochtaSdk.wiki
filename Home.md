@@ -23,4 +23,4 @@
 }
 ```
 3. Specify your access token and other credentials
-4. Make sure to add the '.temp' directory to the git ignore list
+4. Make sure to add the '.temp' directory to the git ignore list so you don't accidentally commit your credentials.
